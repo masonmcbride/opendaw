@@ -1,0 +1,45 @@
+OD1 960
+# studio {"name":"After Hours","master":82,"sel":0,"tracks":[{"id":0,"name":"Glass Keys","mode":"pattern","octave":4,"scale":"C minor","volume":70,"mute":false,"solo":false},{"id":1,"name":"Sub Bass","mode":"pattern","octave":2,"scale":"C minor","volume":86,"mute":false,"solo":false},{"id":2,"name":"Kick","mode":"beats","octave":2,"scale":"C minor","volume":96,"mute":false,"solo":false},{"id":3,"name":"Snare","mode":"beats","octave":2,"scale":"C minor","volume":75,"mute":false,"solo":false},{"id":4,"name":"Hi-Hat","mode":"beats","octave":3,"scale":"C minor","volume":56,"mute":false,"solo":false}]}
+tempo 0 535714
+sound 0 432 455 57 0 50 62
+0 720 0 0 60 91
+0 720 0 0 67 92
+480 480 0 0 70 86
+960 480 0 0 63 85
+1440 480 0 0 67 90
+1680 240 0 0 72 78
+1920 720 0 0 65 96
+1920 480 0 0 68 80
+2400 480 0 0 63 87
+2880 480 0 0 60 94
+3120 480 0 0 67 90
+3600 240 0 0 62 68
+sound 1 118 545 71 0 33 50
+0 720 1 0 36 122
+720 240 1 0 36 98
+1440 480 1 0 39 116
+1920 720 1 0 41 120
+2640 240 1 0 39 88
+3360 480 1 0 34 108
+sound 2 242 820 79 0 50 50
+0 240 2 0 36 122
+720 240 2 0 36 122
+1440 240 2 0 36 122
+1920 240 2 0 36 122
+2640 240 2 0 36 122
+3360 240 2 0 36 122
+sound 3 528 809 62 8 50 50
+960 240 3 0 36 117
+2880 240 3 0 36 117
+sound 4 855 790 46 -21 50 50
+0 240 4 0 48 60
+480 240 4 0 48 97
+960 240 4 0 48 60
+1440 240 4 0 48 97
+1680 240 4 0 48 43
+1920 240 4 0 48 60
+2400 240 4 0 48 97
+2880 240 4 0 48 60
+3360 240 4 0 48 97
+3600 240 4 0 48 43
+end 3840

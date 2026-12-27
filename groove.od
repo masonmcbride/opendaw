@@ -1,0 +1,12 @@
+OD1 960
+tempo 0 468750  # 128 BPM
+# Two bars from the panning sub experiment
+# tick  duration  track  channel  key  velocity
+0       1200      0      0        31   117
+1440    480       0      0        31   91
+1920    960       0      0        34   107
+3120    720       0      0        29   99
+3840    960       0      0        31   114
+5040    720       0      0        36   83
+5760    1200      0      0        34   107
+7200    480       0      0        29   89
